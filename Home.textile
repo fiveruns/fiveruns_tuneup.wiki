@@ -1,1 +1,1 @@
-Check out the [[Known Issues]] page for a list of bugs we've encountered in the current source.
+Check out the [[KnownIssues]] page for a list of bugs we've encountered in the current source.
