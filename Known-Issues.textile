@@ -7,4 +7,4 @@ Due to the difficulty of sufficiently isolating the TuneUp panel from the host a
 * Very small time values are shown as 0.0; this can be misleading
 * -Handle valid content types other than text/html (like strict XHTML with content type application/xhmtl+xml)- (fixed: v0.8.5) 
 * -Alert notices push down absolute/fixed elements- (fixed: v0.8.4)
-* Doesn't appear to be compatible with ActionWebService when installed in vendor/gems (see http://pastie.org/232724)
+* Doesn't appear to be compatible with ActionWebService when installed in vendor/gems (see "http://pastie.org/232724":http://pastie.org/232724)
