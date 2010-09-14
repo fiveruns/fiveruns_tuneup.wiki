@@ -4,5 +4,5 @@ Due to the difficulty of sufficiently isolating the TuneUp panel from the host a
 
 * CSS to line bars up only goes down to an explicit depth; bars in steps deeper than 6 (?) may shift right.
 * Negative "Other" values have been reported (http://twitter.com/edbond/statuses/823352739)
-* -Alert notices push down absolute/fixed elements- (fixed: v0.8.4)
 * -Handle valid content types other than text/html (like strict XHTML with content type application/xhmtl+xml)- (fixed: v0.8.5) 
+* -Alert notices push down absolute/fixed elements- (fixed: v0.8.4)
