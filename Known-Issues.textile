@@ -4,6 +4,6 @@ Due to the difficulty of sufficiently isolating the TuneUp panel from the host a
 
 h2. v0.8.3
 
-* Alert notices push down absolute/fixed elements
+* -Alert notices push down absolute/fixed elements-
 * CSS to line bars up only goes down to an explicit depth; bars in steps deeper than 6 (?) may shift right.
 * Negative "Other" values have been reported (http://twitter.com/edbond/statuses/823352739)
