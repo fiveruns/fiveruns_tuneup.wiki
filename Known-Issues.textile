@@ -1,0 +1,6 @@
+h2. v0.8.3
+
+* Host application CSS can interfere with the TuneUp panel, making things ugly/unusable (please send fixes!)
+* Alert notices push down absolute/fixed elements
+* CSS to line bars up only goes down to an explicit depth; bars in steps deeper than 6 (?) may shift right.
+* Negative "Other" values have been reported
