@@ -1,6 +1,6 @@
 h2. Ungoing Issues
 
-Due to the difficulty of sufficiently isolating the TuneUp panel from the host application,  CSS can interfere with the TuneUp panel, making things ugly/unusable.  We'd appreciate any CSS (or JS) that help fix this problem (plase send pull requests!)
+Due to the difficulty of sufficiently isolating the TuneUp panel from the host application,  CSS can interfere with the TuneUp panel, making things ugly/unusable.  We'd appreciate any CSS (or JS) that help fix this problem (please send pull requests!)
 
 h2. v0.8.3
 
